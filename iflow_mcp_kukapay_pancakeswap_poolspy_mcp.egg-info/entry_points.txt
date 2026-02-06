@@ -1,0 +1,2 @@
+[console_scripts]
+pancakeswap-poolspy-mcp = main:main

@@ -100,3 +100,7 @@ async def get_new_pools_bsc(time_range_seconds: int = 300, limit: int = 100) -> 
 # Run the server
 if __name__ == "__main__":
     mcp.run()
+
+def main():
+    """Entry point for the package script"""
+    mcp.run()
